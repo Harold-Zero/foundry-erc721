@@ -243,6 +243,7 @@ $ forge snapshot --match-test testWithdrawWithMultipleFunder
 ```shell
 $ git add .
 $ git commit -m "描述你的更改"
+$ git remote add origin https://github.com/Harold-Zero/foundry-erc721.git 
 $ git push -u origin master 
 $ git remote -v 
 $ git log 
